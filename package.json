@@ -1,0 +1,13 @@
+{
+  "name": "captive-portal-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo captive portal cho đồ án an toàn thông tin",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dns2": "^2.1.0"
+  }
+}

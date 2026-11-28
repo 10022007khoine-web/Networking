@@ -1,0 +1,119 @@
+﻿================================================================================
+        BÁO CÁO PHÂN TÍCH MẠNG CHUYÊN SÂU (DNS FIREWALL & TELEMETRY)
+        Cập nhật lúc: 03:32:07 14/11/2026 | Web Dashboard: http://localhost:8080
+================================================================================
+
+1. HỒ SƠ CHI TIẾT TỪNG THIẾT BỊ:
+--------------------------------------------------------------------------------
+• IP Thiết bị      : 192.168.137.225
+  Hãng / Loại      : Router / Thiết bị mạng (Xiaomi / CMCC) (Firmware Router)
+  Địa chỉ MAC      : A4:A9:30:35:C9:F7 [MAC phần cứng gốc]
+  Thời gian        : 02:08:15 14/11/2026 -> 03:30:43 14/11/2026
+  Thống kê gói tin : Tổng 161 | Đã chặn 0 quảng cáo/tracker
+  Ứng dụng nhận ra : Quản lý Router, Khác / Trình duyệt
+  Top tên miền     : api.miwifi.com (66), sp.aifast.komect.com (14), www.baidu.com (10), 0.pool.ntp.org (10), 1.pool.ntp.org (10), 2.pool.ntp.org (10), 0.asia.pool.ntp.org (10)
+  Cảnh báo ngầm    : [02:19:42 14/11/2026] CHẠY NGẦM ĐÊM: api.miwifi.com (Quản lý Router) | [02:19:42 14/11/2026] CHẠY NGẦM ĐÊM: api.miwifi.com (Quản lý Router) | [02:21:59 14/11/2026] CHẠY NGẦM ĐÊM: api.miwifi.com (Quản lý Router)
+--------------------------------------------------------------------------------
+
+2. NHẬT KÝ TRUY VẤN KÈM IP ĐÍCH & TRẠNG THÁI (100 DÒNG GẦN NHẤT):
+--------------------------------------------------------------------------------
+[02:38:02 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:38:10 14/11/2026] [ALLOW] 192.168.137.225 -> jtwlgl.nm.chinamobile.com (A (IPv4)) => IP: 111.56.127.69 | App: Khác / Trình duyệt
+[02:40:19 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:40:19 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[02:42:36 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:44:54 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[02:44:54 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[02:47:11 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[02:47:11 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[02:47:21 14/11/2026] [ALLOW] 192.168.137.225 -> www.baidu.com (A (IPv4)) => IP: 103.235.46.96; 103.235.47.188 | App: Khác / Trình duyệt
+[02:47:21 14/11/2026] [ALLOW] 192.168.137.225 -> www.baidu.com (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.pool.ntp.org (A (IPv4)) => IP: 115.165.161.155; 45.252.250.189; 103.221.223.143; 160.22.74.161 | App: Khác / Trình duyệt
+[02:47:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:22 14/11/2026] [ALLOW] 192.168.137.225 -> 1.pool.ntp.org (A (IPv4)) => IP: 45.252.250.189; 103.184.124.254; 160.22.74.161; 103.221.223.143 | App: Khác / Trình duyệt
+[02:47:22 14/11/2026] [ALLOW] 192.168.137.225 -> 1.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:22 14/11/2026] [ALLOW] 192.168.137.225 -> 2.pool.ntp.org (AAAA (IPv6)) => IP: 2001:df4:bac0:0:0:0:e35b:f223; 2400:e920:0:5:0:0:0:14; 2001:df7:c600:13:f816:3eff:fe1d:b3b5; 2400:d760:0:ff09:0:0:0:123 | App: Khác / Trình duyệt
+[02:47:22 14/11/2026] [ALLOW] 192.168.137.225 -> 2.pool.ntp.org (A (IPv4)) => IP: 103.184.124.254; 103.221.223.143; 45.252.250.189; 160.22.74.161 | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 3.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 3.pool.ntp.org (A (IPv4)) => IP: 103.221.223.143; 103.184.124.254; 160.22.74.161; 45.252.250.189 | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 3.asia.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 3.asia.pool.ntp.org (A (IPv4)) => IP: 119.28.183.184; 103.186.118.212; 5.57.11.195; 45.115.225.48 | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.asia.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.asia.pool.ntp.org (A (IPv4)) => IP: 195.225.46.250; 129.250.35.251; 202.28.117.7; 192.100.77.19 | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.cn.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[02:47:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.cn.pool.ntp.org (A (IPv4)) => IP: 5.79.108.34; 162.159.200.1; 111.230.189.174; 162.159.200.123 | App: Khác / Trình duyệt
+[02:48:51 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (A (IPv4)) => IP: 112.13.96.178 | App: Quản lý Router
+[02:48:51 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (AAAA (IPv6)) => IP: 2409:8c28:e00:0:b002:19:238:14 | App: Quản lý Router
+[02:49:29 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:49:29 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[02:51:46 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:54:04 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:54:04 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[02:56:21 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[02:56:21 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[02:58:38 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[02:58:38 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:00:26 14/11/2026] [ALLOW] 192.168.137.225 -> ifa.ihnm.chinamobile.com (A (IPv4)) => IP: 117.134.66.252; 117.134.66.217 | App: Khác / Trình duyệt
+[03:00:26 14/11/2026] [ALLOW] 192.168.137.225 -> ifa.ihnm.chinamobile.com (AAAA (IPv6)) => IP: 2409:8080:3818:e803:0:0:1:14; 2409:8080:3818:e703:0:0:1:d | App: Khác / Trình duyệt
+[03:00:56 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[03:01:51 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (AAAA (IPv6)) => IP: 2409:8c28:e00:0:d012:29:240:37 | App: Quản lý Router
+[03:01:51 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (A (IPv4)) => IP: 39.173.116.73 | App: Quản lý Router
+[03:02:21 14/11/2026] [ALLOW] 192.168.137.225 -> www.baidu.com (A (IPv4)) => IP: 45.113.192.102; 45.113.192.101 | App: Khác / Trình duyệt
+[03:02:21 14/11/2026] [ALLOW] 192.168.137.225 -> www.baidu.com (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.pool.ntp.org (A (IPv4)) => IP: 103.184.124.254; 103.221.223.143; 160.22.74.161; 45.252.250.189 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 1.pool.ntp.org (A (IPv4)) => IP: 45.252.250.189; 103.184.124.254; 160.22.74.161; 103.221.223.143 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 1.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 2.pool.ntp.org (A (IPv4)) => IP: 160.22.74.161; 103.184.124.254; 45.252.250.189; 103.221.223.143 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 2.pool.ntp.org (AAAA (IPv6)) => IP: 2400:d760:0:ff09:0:0:0:123; 2001:df7:c600:13:f816:3eff:fe1d:b3b5; 2001:df4:bac0:0:0:0:e35b:f223; 2400:e920:0:5:0:0:0:14 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 3.pool.ntp.org (A (IPv4)) => IP: 45.252.250.189; 160.22.74.161; 115.165.161.155; 103.221.223.143 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 3.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 3.asia.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 3.asia.pool.ntp.org (A (IPv4)) => IP: 185.18.207.158; 202.28.117.7; 103.147.22.149; 103.186.118.223 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.asia.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.asia.pool.ntp.org (A (IPv4)) => IP: 103.186.118.218; 103.186.118.211; 152.36.202.194; 192.100.77.19 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.cn.pool.ntp.org (A (IPv4)) => IP: 162.159.200.1; 210.28.130.4; 5.79.108.34; 119.28.183.184 | App: Khác / Trình duyệt
+[03:02:22 14/11/2026] [ALLOW] 192.168.137.225 -> 0.cn.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:03:13 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[03:03:13 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:05:31 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[03:07:48 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:07:48 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:10:06 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:10:06 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:12:18 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:12:18 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:14:41 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:14:41 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:14:52 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (AAAA (IPv6)) => IP: 2409:8c28:e00:0:d012:29:240:37 | App: Quản lý Router
+[03:14:52 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (A (IPv4)) => IP: 111.1.51.187 | App: Quản lý Router
+[03:16:58 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:16:58 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:17:21 14/11/2026] [ALLOW] 192.168.137.225 -> www.baidu.com (A (IPv4)) => IP: 45.113.192.101; 45.113.192.102 | App: Khác / Trình duyệt
+[03:17:21 14/11/2026] [ALLOW] 192.168.137.225 -> www.baidu.com (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.pool.ntp.org (A (IPv4)) => IP: 103.221.223.143; 160.22.74.161; 45.252.250.189; 115.165.161.155 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 1.pool.ntp.org (A (IPv4)) => IP: 160.22.74.161; 103.221.223.143; 103.184.124.254; 45.252.250.189 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 1.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 2.pool.ntp.org (A (IPv4)) => IP: 103.221.223.143; 160.22.74.161; 45.252.250.189; 115.165.161.155 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 2.pool.ntp.org (AAAA (IPv6)) => IP: 2400:d760:0:ff09:0:0:0:123; 2001:df4:bac0:0:0:0:e35b:f223; 2001:df7:c600:13:f816:3eff:fe1d:b3b5; 2400:e920:0:5:0:0:0:14 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 3.pool.ntp.org (A (IPv4)) => IP: 103.221.223.143; 45.252.250.189; 160.22.74.161; 103.184.124.254 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 3.asia.pool.ntp.org (A (IPv4)) => IP: 162.159.200.123; 152.42.247.214; 94.237.79.110; 143.110.241.116 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.asia.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.asia.pool.ntp.org (A (IPv4)) => IP: 111.230.189.174; 149.255.155.210; 202.28.92.208; 103.186.118.222 | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.cn.pool.ntp.org (AAAA (IPv6)) => IP: N/A | App: Khác / Trình duyệt
+[03:17:23 14/11/2026] [ALLOW] 192.168.137.225 -> 0.cn.pool.ntp.org (A (IPv4)) => IP: 111.230.189.174; 217.60.237.102; 139.199.214.202; 139.199.215.251 | App: Khác / Trình duyệt
+[03:19:15 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:21:33 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[03:21:33 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:23:50 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:23:50 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:26:08 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:26:08 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[03:27:30 14/11/2026] [ALLOW] 192.168.137.225 -> jtwlgl.nm.chinamobile.com (A (IPv4)) => IP: 111.56.127.69 | App: Khác / Trình duyệt
+[03:27:52 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (AAAA (IPv6)) => IP: 2409:8c28:202:1b:2469:26:169:14 | App: Quản lý Router
+[03:27:52 14/11/2026] [ALLOW] 192.168.137.225 -> sp.aifast.komect.com (A (IPv4)) => IP: 39.173.116.73 | App: Quản lý Router
+[03:28:25 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router
+[03:28:25 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.140; 47.237.132.218 | App: Quản lý Router
+[03:30:43 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (A (IPv4)) => IP: 47.237.132.218; 47.237.132.140 | App: Quản lý Router
+[03:30:43 14/11/2026] [ALLOW] 192.168.137.225 -> api.miwifi.com (AAAA (IPv6)) => IP: N/A | App: Quản lý Router

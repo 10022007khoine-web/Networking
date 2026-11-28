@@ -1,0 +1,36 @@
+﻿====================================================================
+       BÁO CÁO THIẾT BỊ & NHẬT KÝ TRUY CẬP MẠNG (DNS LOG)
+       Cập nhật lần cuối: 22:32:39 12/11/2026
+====================================================================
+
+1. THÔNG TIN CÁC THIẾT BỊ TRONG MẠNG:
+--------------------------------------------------------------------
+• Địa chỉ IP      : 192.168.137.225
+  Hãng / Thiết bị : Router / Thiết bị mạng (Xiaomi / CMCC)
+  Hệ điều hành    : Firmware Router
+  Địa chỉ MAC     : A4:A9:30:35:C9:F7 [MAC phần cứng gốc]
+  Hoạt động       : Từ 22:32:20 12/11/2026 đến 22:32:37 12/11/2026
+  Tổng truy vấn   : 17 gói tin
+  Ứng dụng/Dịch vụ: Khác / Trình duyệt, Hệ thống quản lý Router
+  Top tên miền    : www.baidu.com (2 lần), 0.pool.ntp.org (2 lần), 1.pool.ntp.org (2 lần), 2.pool.ntp.org (2 lần), 3.pool.ntp.org (2 lần)
+--------------------------------------------------------------------
+
+2. NHẬT KÝ TRUY VẤN CHI TIẾT THEO THỜI GIAN:
+--------------------------------------------------------------------
+[22:32:20 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: www.baidu.com
+[22:32:20 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: www.baidu.com
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 0.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 0.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 1.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 1.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 2.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 2.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 3.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 3.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 3.asia.pool.ntp.org
+[22:32:21 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 0.asia.pool.ntp.org
+[22:32:22 12/11/2026] | IP: 192.168.137.225 | Hãng: Đang tra cứu hãng... | App: Khác / Trình duyệt | Domain: 0.cn.pool.ntp.org
+[22:32:30 12/11/2026] | IP: 192.168.137.225 | Hãng: Router / Thiết bị mạng (Xiaomi / CMCC) | App: Hệ thống quản lý Router | Domain: sp.aifast.komect.com
+[22:32:30 12/11/2026] | IP: 192.168.137.225 | Hãng: Router / Thiết bị mạng (Xiaomi / CMCC) | App: Hệ thống quản lý Router | Domain: sp.aifast.komect.com
+[22:32:37 12/11/2026] | IP: 192.168.137.225 | Hãng: Router / Thiết bị mạng (Xiaomi / CMCC) | App: Hệ thống quản lý Router | Domain: api.miwifi.com
+[22:32:37 12/11/2026] | IP: 192.168.137.225 | Hãng: Router / Thiết bị mạng (Xiaomi / CMCC) | App: Hệ thống quản lý Router | Domain: api.miwifi.com
